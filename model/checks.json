@@ -1,0 +1,132 @@
+[
+  {
+    "inputs": {
+      "Size": -2.516579279,
+      "Weight": -1.226960389,
+      "Sweetness": -0.358848026,
+      "Crunchiness": 0.417753301,
+      "Juiciness": 1.258175411,
+      "Ripeness": 1.801802496,
+      "Acidity": 0.889659108
+    },
+    "p_bad": 0.9937159146496994,
+    "quality": "bad"
+  },
+  {
+    "inputs": {
+      "Size": -2.894795693,
+      "Weight": -1.649702587,
+      "Sweetness": 1.820986308,
+      "Crunchiness": 2.706713255,
+      "Juiciness": -0.484924511,
+      "Ripeness": -0.581211313,
+      "Acidity": -0.771607308
+    },
+    "p_bad": 0.99274081340275,
+    "quality": "bad"
+  },
+  {
+    "inputs": {
+      "Size": -0.57575845,
+      "Weight": -4.425986303,
+      "Sweetness": -0.261717525,
+      "Crunchiness": -1.557399872,
+      "Juiciness": 5.079227105,
+      "Ripeness": -1.727586272,
+      "Acidity": 1.50903555
+    },
+    "p_bad": 0.013700274207822456,
+    "quality": "good"
+  },
+  {
+    "inputs": {
+      "Size": -2.779781776,
+      "Weight": -1.456217016,
+      "Sweetness": -0.94383564,
+      "Crunchiness": 2.319533872,
+      "Juiciness": 1.313009926,
+      "Ripeness": 3.181730586,
+      "Acidity": 2.724627734
+    },
+    "p_bad": 0.9812531709514989,
+    "quality": "bad"
+  },
+  {
+    "inputs": {
+      "Size": 0.500269817,
+      "Weight": -1.84228235,
+      "Sweetness": 1.410976859,
+      "Crunchiness": -0.508554725,
+      "Juiciness": -1.019181254,
+      "Ripeness": -1.021734105,
+      "Acidity": 1.458007057
+    },
+    "p_bad": 0.11231060257247014,
+    "quality": "good"
+  },
+  {
+    "inputs": {
+      "Size": 0.543925986,
+      "Weight": 0.351044672,
+      "Sweetness": 0.254268897,
+      "Crunchiness": -0.229104749,
+      "Juiciness": 1.936577931,
+      "Ripeness": -1.897021997,
+      "Acidity": 1.34871204
+    },
+    "p_bad": 0.173119444075259,
+    "quality": "good"
+  },
+  {
+    "inputs": {
+      "Size": 1.476864377,
+      "Weight": -2.308493433,
+      "Sweetness": -0.472105788,
+      "Crunchiness": -1.674135404,
+      "Juiciness": 2.1078688,
+      "Ripeness": 0.396478996,
+      "Acidity": 2.714357454
+    },
+    "p_bad": 0.009109765635217922,
+    "quality": "good"
+  },
+  {
+    "inputs": {
+      "Size": 2.707034725,
+      "Weight": 2.388530982,
+      "Sweetness": -2.543166735,
+      "Crunchiness": 3.289255126,
+      "Juiciness": -2.678043398,
+      "Ripeness": 0.629369301,
+      "Acidity": 1.421059511
+    },
+    "p_bad": 0.003943812645264156,
+    "quality": "good"
+  },
+  {
+    "inputs": {
+      "Size": -1.538623627,
+      "Weight": 0.194289997,
+      "Sweetness": -0.925396631,
+      "Crunchiness": 1.119382152,
+      "Juiciness": -0.678275352,
+      "Ripeness": 1.809142627,
+      "Acidity": 1.155911804
+    },
+    "p_bad": 0.9909145250931553,
+    "quality": "bad"
+  },
+  {
+    "inputs": {
+      "Size": -4.19035705,
+      "Weight": -1.464152548,
+      "Sweetness": 1.992728322,
+      "Crunchiness": 1.669223215,
+      "Juiciness": -1.242469829,
+      "Ripeness": 0.280871732,
+      "Acidity": 3.270969072
+    },
+    "p_bad": 0.9950445998790794,
+    "quality": "bad"
+  }
+]
